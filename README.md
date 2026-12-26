@@ -1,6 +1,6 @@
 # foot
 
-minimal foot terminal configuration using catppuccin mocha with pink (`#f38ba8`) accents.
+simple foot terminal configuration using catppuccin mocha with pink (`#f38ba8`) accents.
 
 ## details
 - **font:** Iosevka (12)
